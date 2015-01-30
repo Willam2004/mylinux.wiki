@@ -8,6 +8,6 @@
 
 > http://coolshell.cn/articles/11312.html
 
-*makefile教程
+* makefile教程
 写的浅显易懂的。
 > http://www.cnblogs.com/liyanwei/archive/2010/04/29/1723931.html
