@@ -12,3 +12,8 @@
 写的浅显易懂的。
 
 > http://www.cnblogs.com/liyanwei/archive/2010/04/29/1723931.html
+
+*如何在vim中执行shell命令
+`:!shell`
+
+> http://blog.csdn.net/topgun_chenlingyun/article/details/8013115
